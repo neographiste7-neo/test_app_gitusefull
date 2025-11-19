@@ -9,7 +9,7 @@ function App() {
       <div>
        
       </div>
-      <h1>New changt</h1>
+      <h1>New chang</h1>
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
           count is {count}
